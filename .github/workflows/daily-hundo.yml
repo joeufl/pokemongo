@@ -1,0 +1,27 @@
+name: Daily hundo CP
+
+on:
+  schedule:
+    - cron: "17 9 * * *"   # 09:17 UTC, same calendar date across US time zones
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build hundo.json and page.html
+        run: python3 -I generate.py --date "$(date -u +%F)" --out page.html --json hundo.json
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add hundo.json page.html
+          git diff --cached --quiet || git commit -m "Update hundo CP for $(date -u +%F)"
+          git push

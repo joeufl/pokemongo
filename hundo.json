@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-28",
+  "event": "Clefable Super Mega Raid Day",
+  "eventType": "raid-day",
+  "pokemon": "Clefable",
+  "cp_l20": 1392,
+  "cp_l25_boosted": 1741,
+  "all": [
+    {
+      "name": "Clefable",
+      "speciesId": "clefable",
+      "atk": 178,
+      "def": 162,
+      "sta": 216,
+      "cp_l20": 1392,
+      "cp_l25_boosted": 1741
+    }
+  ],
+  "generated_utc": "2026-11-28 17:39 UTC"
+}
