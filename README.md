@@ -7,7 +7,7 @@ A GitHub Action rebuilds it every day at 09:17 UTC.
 Raw URL for iPhone Shortcuts:
 https://raw.githubusercontent.com/joeufl/pokemongo/main/hundo.json
 
-Keys: `pokemon`, `cp_l20`, `cp_l25_boosted`, `event`, `date`, and `all` (every featured Pokémon when there is more than one).
+Keys: `pokemon`, `cp_l20`, `cp_l25_boosted`, `event`, `date`, `all` (every featured Pokémon), and `summary` (one ready-to-show line per Pokémon).
 
 Sources: event data from Leek Duck via ScrapedDuck; base stats and CP multipliers from the PvPoke game master.
 CP = floor((Atk+15) · √(Def+15) · √(Sta+15) · CPM² / 10).
