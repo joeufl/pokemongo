@@ -115,7 +115,7 @@ def main():
 
     data = {"date": a.date, "event": label, "eventType": etype, "pokemon": rows[0]["name"],
             "cp_l20": rows[0]["cp_l20"], "cp_l25_boosted": rows[0]["cp_l25_boosted"], "all": rows,
-            "summary": "\n".join(f'{r["name"]}: {r["cp_l20"]} (L20) / {r["cp_l25_boosted"]} (L25 boosted)' for r in rows),
+            "summary": "\n".join(f'{r["name"]}: {r["cp_l20"]} / {r["cp_l25_boosted"]}' for r in rows),
             "generated_utc": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")}
     import os
     tpl = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "template.html")).read()
