@@ -9,49 +9,34 @@
     {
       "name": "Deoxys (Normal)",
       "speciesId": "deoxys",
-      "atk": 345,
-      "def": 115,
-      "sta": 137,
       "cp_l20": 1806,
       "cp_l25_boosted": 2257
     },
     {
       "name": "Deoxys (Defense)",
       "speciesId": "deoxys_defense",
-      "atk": 144,
-      "def": 330,
-      "sta": 137,
       "cp_l20": 1299,
       "cp_l25_boosted": 1624
     },
     {
       "name": "Deoxys (Attack)",
       "speciesId": "deoxys_attack",
-      "atk": 414,
-      "def": 46,
-      "sta": 137,
       "cp_l20": 1474,
       "cp_l25_boosted": 1842
     },
     {
       "name": "Deoxys (Speed)",
       "speciesId": "deoxys_speed",
-      "atk": 230,
-      "def": 218,
-      "sta": 137,
       "cp_l20": 1645,
       "cp_l25_boosted": 2056
     },
     {
       "name": "Shadow Tornadus (Incarnate)",
       "speciesId": "tornadus_incarnate",
-      "atk": 266,
-      "def": 164,
-      "sta": 188,
       "cp_l20": 1911,
       "cp_l25_boosted": 2389
     }
   ],
   "summary": "Deoxys (Normal): 1806 / 2257\nDeoxys (Defense): 1299 / 1624\nDeoxys (Attack): 1474 / 1842\nDeoxys (Speed): 1645 / 2056\nShadow Tornadus (Incarnate): 1911 / 2389",
-  "generated_utc": "2026-11-29 16:46 UTC"
+  "generated_utc": "2026-11-29 16:51 UTC"
 }
