@@ -2,7 +2,10 @@ name: Daily hundo CP
 
 on:
   schedule:
-    - cron: "17 9 * * *"   # 09:17 UTC, same calendar date across US time zones
+    # Two daily times (UTC). GitHub can delay or drop scheduled runs, so the
+    # second one is a backup; a run with no change makes no commit.
+    - cron: "17 9 * * *"    # 4:17 AM Eastern
+    - cron: "43 12 * * *"   # 7:43 AM Eastern
   workflow_dispatch:
 
 permissions:
