@@ -114,7 +114,7 @@ def main():
         sys.exit("no Pokemon resolved; page not written")
 
     data = {"date": a.date, "event": label, "eventType": etype, "pokemon": rows[0]["name"],
-            "cp_l20": rows[0]["cp_l20"], "cp_l25_boosted": rows[0]["cp_l25_boosted"], "all": rows,
+            "cp_l20": rows[0]["cp_l20"], "cp_l25_boosted": rows[0]["cp_l25_boosted"], "all": [{k: v for k, v in r.items() if k not in ("atk", "def", "sta")} for r in rows],
             "summary": "\n".join(f'{r["name"]}: {r["cp_l20"]} / {r["cp_l25_boosted"]}' for r in rows),
             "generated_utc": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")}
     import os
