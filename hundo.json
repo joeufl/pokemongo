@@ -1,20 +1,56 @@
 {
-  "date": "2026-11-28",
-  "event": "Clefable Super Mega Raid Day",
-  "eventType": "raid-day",
-  "pokemon": "Clefable",
-  "cp_l20": 1392,
-  "cp_l25_boosted": 1741,
+  "date": "2026-11-29",
+  "event": "Current 5-star raid bosses",
+  "eventType": "raid-battles",
+  "pokemon": "Deoxys (Normal)",
+  "cp_l20": 1806,
+  "cp_l25_boosted": 2257,
   "all": [
     {
-      "name": "Clefable",
-      "speciesId": "clefable",
-      "atk": 178,
-      "def": 162,
-      "sta": 216,
-      "cp_l20": 1392,
-      "cp_l25_boosted": 1741
+      "name": "Deoxys (Normal)",
+      "speciesId": "deoxys",
+      "atk": 345,
+      "def": 115,
+      "sta": 137,
+      "cp_l20": 1806,
+      "cp_l25_boosted": 2257
+    },
+    {
+      "name": "Deoxys (Defense)",
+      "speciesId": "deoxys_defense",
+      "atk": 144,
+      "def": 330,
+      "sta": 137,
+      "cp_l20": 1299,
+      "cp_l25_boosted": 1624
+    },
+    {
+      "name": "Deoxys (Attack)",
+      "speciesId": "deoxys_attack",
+      "atk": 414,
+      "def": 46,
+      "sta": 137,
+      "cp_l20": 1474,
+      "cp_l25_boosted": 1842
+    },
+    {
+      "name": "Deoxys (Speed)",
+      "speciesId": "deoxys_speed",
+      "atk": 230,
+      "def": 218,
+      "sta": 137,
+      "cp_l20": 1645,
+      "cp_l25_boosted": 2056
+    },
+    {
+      "name": "Shadow Tornadus (Incarnate)",
+      "speciesId": "tornadus_incarnate",
+      "atk": 266,
+      "def": 164,
+      "sta": 188,
+      "cp_l20": 1911,
+      "cp_l25_boosted": 2389
     }
   ],
-  "generated_utc": "2026-11-28 17:39 UTC"
+  "generated_utc": "2026-11-29 16:18 UTC"
 }
