@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-02",
-  "event": "Regidrago Raid Hour",
-  "eventType": "raid-hour",
-  "pokemon": "Regidrago",
-  "cp_l20": 1699,
-  "cp_l25_boosted": 2124,
+  "date": "2026-12-03",
+  "event": "Wimpod Spotlight Hour",
+  "eventType": "pokemon-spotlight-hour",
+  "pokemon": "Wimpod",
+  "cp_l20": 286,
+  "cp_l25_boosted": 358,
   "all": [
     {
-      "name": "Regidrago",
-      "speciesId": "regidrago",
-      "cp_l20": 1699,
-      "cp_l25_boosted": 2124
+      "name": "Wimpod",
+      "speciesId": "wimpod",
+      "cp_l20": 286,
+      "cp_l25_boosted": 358
     }
   ],
-  "summary": "Regidrago: 1699 / 2124",
-  "generated_utc": "2026-12-02 11:19 UTC"
+  "summary": "Wimpod: 286 / 358",
+  "generated_utc": "2026-12-03 11:44 UTC"
 }
