@@ -1,18 +1,24 @@
 {
-  "date": "2026-12-03",
-  "event": "Wimpod Spotlight Hour",
-  "eventType": "pokemon-spotlight-hour",
-  "pokemon": "Wimpod",
-  "cp_l20": 286,
-  "cp_l25_boosted": 358,
+  "date": "2026-12-04",
+  "event": "Current 5-star raid bosses",
+  "eventType": "raid-battles",
+  "pokemon": "Regidrago",
+  "cp_l20": 1699,
+  "cp_l25_boosted": 2124,
   "all": [
     {
-      "name": "Wimpod",
-      "speciesId": "wimpod",
-      "cp_l20": 286,
-      "cp_l25_boosted": 358
+      "name": "Regidrago",
+      "speciesId": "regidrago",
+      "cp_l20": 1699,
+      "cp_l25_boosted": 2124
+    },
+    {
+      "name": "Shadow Dialga",
+      "speciesId": "dialga",
+      "cp_l20": 2307,
+      "cp_l25_boosted": 2884
     }
   ],
-  "summary": "Wimpod: 286 / 358",
-  "generated_utc": "2026-12-03 15:19 UTC"
+  "summary": "Regidrago: 1699 / 2124\nShadow Dialga: 2307 / 2884",
+  "generated_utc": "2026-12-04 10:24 UTC"
 }
