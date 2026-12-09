@@ -1,24 +1,60 @@
 {
-  "date": "2026-12-08",
-  "event": "Current 5-star raid bosses",
-  "eventType": "raid-battles",
-  "pokemon": "Regidrago",
-  "cp_l20": 1699,
-  "cp_l25_boosted": 2124,
+  "date": "2026-12-09",
+  "event": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago Raid Hour",
+  "eventType": "raid-hour",
+  "pokemon": "Latias",
+  "cp_l20": 2006,
+  "cp_l25_boosted": 2507,
   "all": [
+    {
+      "name": "Latias",
+      "speciesId": "latias",
+      "cp_l20": 2006,
+      "cp_l25_boosted": 2507
+    },
+    {
+      "name": "Latios",
+      "speciesId": "latios",
+      "cp_l20": 2178,
+      "cp_l25_boosted": 2723
+    },
+    {
+      "name": "Heatran",
+      "speciesId": "heatran",
+      "cp_l20": 2145,
+      "cp_l25_boosted": 2681
+    },
+    {
+      "name": "Cobalion",
+      "speciesId": "cobalion",
+      "cp_l20": 1727,
+      "cp_l25_boosted": 2159
+    },
+    {
+      "name": "Terrakion",
+      "speciesId": "terrakion",
+      "cp_l20": 2113,
+      "cp_l25_boosted": 2641
+    },
+    {
+      "name": "Virizion",
+      "speciesId": "virizion",
+      "cp_l20": 1727,
+      "cp_l25_boosted": 2159
+    },
+    {
+      "name": "Regieleki",
+      "speciesId": "regieleki",
+      "cp_l20": 1602,
+      "cp_l25_boosted": 2002
+    },
     {
       "name": "Regidrago",
       "speciesId": "regidrago",
       "cp_l20": 1699,
       "cp_l25_boosted": 2124
-    },
-    {
-      "name": "Shadow Dialga",
-      "speciesId": "dialga",
-      "cp_l20": 2307,
-      "cp_l25_boosted": 2884
     }
   ],
-  "summary": "Regidrago: 1699 / 2124\nShadow Dialga: 2307 / 2884",
-  "generated_utc": "2026-12-08 23:47 UTC"
+  "summary": "Latias: 2006 / 2507\nLatios: 2178 / 2723\nHeatran: 2145 / 2681\nCobalion: 1727 / 2159\nTerrakion: 2113 / 2641\nVirizion: 1727 / 2159\nRegieleki: 1602 / 2002\nRegidrago: 1699 / 2124",
+  "generated_utc": "2026-12-09 10:24 UTC"
 }
