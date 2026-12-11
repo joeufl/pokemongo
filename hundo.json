@@ -1,18 +1,24 @@
 {
-  "date": "2026-12-10",
-  "event": "Starly Spotlight Hour",
-  "eventType": "pokemon-spotlight-hour",
-  "pokemon": "Starly",
-  "cp_l20": 410,
-  "cp_l25_boosted": 513,
+  "date": "2026-12-11",
+  "event": "Current 5-star raid bosses",
+  "eventType": "raid-battles",
+  "pokemon": "Regidrago",
+  "cp_l20": 1699,
+  "cp_l25_boosted": 2124,
   "all": [
     {
-      "name": "Starly",
-      "speciesId": "starly",
-      "cp_l20": 410,
-      "cp_l25_boosted": 513
+      "name": "Regidrago",
+      "speciesId": "regidrago",
+      "cp_l20": 1699,
+      "cp_l25_boosted": 2124
+    },
+    {
+      "name": "Shadow Dialga",
+      "speciesId": "dialga",
+      "cp_l20": 2307,
+      "cp_l25_boosted": 2884
     }
   ],
-  "summary": "Starly: 410 / 513",
-  "generated_utc": "2026-12-10 03:40 UTC"
+  "summary": "Regidrago: 1699 / 2124\nShadow Dialga: 2307 / 2884",
+  "generated_utc": "2026-12-11 02:43 UTC"
 }
