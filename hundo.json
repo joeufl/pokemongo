@@ -1,24 +1,96 @@
 {
-  "date": "2026-12-11",
-  "event": "Current 5-star raid bosses",
-  "eventType": "raid-battles",
-  "pokemon": "Regidrago",
-  "cp_l20": 1699,
-  "cp_l25_boosted": 2124,
+  "date": "2026-12-12",
+  "event": "December Community Day 2026",
+  "eventType": "community-day",
+  "pokemon": "Vulpix",
+  "cp_l20": 504,
+  "cp_l25_boosted": 631,
   "all": [
     {
-      "name": "Regidrago",
-      "speciesId": "regidrago",
-      "cp_l20": 1699,
-      "cp_l25_boosted": 2124
+      "name": "Vulpix",
+      "speciesId": "vulpix",
+      "cp_l20": 504,
+      "cp_l25_boosted": 631
     },
     {
-      "name": "Shadow Dialga",
-      "speciesId": "dialga",
-      "cp_l20": 2307,
-      "cp_l25_boosted": 2884
+      "name": "Alolan Vulpix",
+      "speciesId": "vulpix_alolan",
+      "cp_l20": 504,
+      "cp_l25_boosted": 631
+    },
+    {
+      "name": "Grookey",
+      "speciesId": "grookey",
+      "cp_l20": 620,
+      "cp_l25_boosted": 775
+    },
+    {
+      "name": "Scorbunny",
+      "speciesId": "scorbunny",
+      "cp_l20": 627,
+      "cp_l25_boosted": 783
+    },
+    {
+      "name": "Lechonk",
+      "speciesId": "lechonk",
+      "cp_l20": 418,
+      "cp_l25_boosted": 523
+    },
+    {
+      "name": "Tinkatink",
+      "speciesId": "tinkatink",
+      "cp_l20": 491,
+      "cp_l25_boosted": 614
+    },
+    {
+      "name": "Piplup",
+      "speciesId": "piplup",
+      "cp_l20": 614,
+      "cp_l25_boosted": 767
+    },
+    {
+      "name": "Zorua",
+      "speciesId": "zorua",
+      "cp_l20": 671,
+      "cp_l25_boosted": 839
+    },
+    {
+      "name": "Pawniard",
+      "speciesId": "pawniard",
+      "cp_l20": 819,
+      "cp_l25_boosted": 1024
+    },
+    {
+      "name": "Sobble",
+      "speciesId": "sobble",
+      "cp_l20": 627,
+      "cp_l25_boosted": 783
+    },
+    {
+      "name": "Nickit",
+      "speciesId": "nickit",
+      "cp_l20": 408,
+      "cp_l25_boosted": 510
+    },
+    {
+      "name": "Frigibax",
+      "speciesId": "frigibax",
+      "cp_l20": 712,
+      "cp_l25_boosted": 891
+    },
+    {
+      "name": "Gible",
+      "speciesId": "gible",
+      "cp_l20": 635,
+      "cp_l25_boosted": 794
+    },
+    {
+      "name": "Deino",
+      "speciesId": "deino",
+      "cp_l20": 606,
+      "cp_l25_boosted": 758
     }
   ],
-  "summary": "Regidrago: 1699 / 2124\nShadow Dialga: 2307 / 2884",
-  "generated_utc": "2026-12-11 06:10 UTC"
+  "summary": "Vulpix: 504 / 631\nAlolan Vulpix: 504 / 631\nGrookey: 620 / 775\nScorbunny: 627 / 783\nLechonk: 418 / 523\nTinkatink: 491 / 614\nPiplup: 614 / 767\nZorua: 671 / 839\nPawniard: 819 / 1024\nSobble: 627 / 783\nNickit: 408 / 510\nFrigibax: 712 / 891\nGible: 635 / 794\nDeino: 606 / 758",
+  "generated_utc": "2026-12-12 02:35 UTC"
 }
