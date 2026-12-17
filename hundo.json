@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-16",
-  "event": "Ho-Oh Raid Hour",
-  "eventType": "raid-hour",
-  "pokemon": "Ho-Oh",
-  "cp_l20": 2207,
-  "cp_l25_boosted": 2759,
+  "date": "2026-12-17",
+  "event": "Bergmite Spotlight Hour",
+  "eventType": "pokemon-spotlight-hour",
+  "pokemon": "Bergmite",
+  "cp_l20": 694,
+  "cp_l25_boosted": 868,
   "all": [
     {
-      "name": "Ho-Oh",
-      "speciesId": "ho_oh",
-      "cp_l20": 2207,
-      "cp_l25_boosted": 2759
+      "name": "Bergmite",
+      "speciesId": "bergmite",
+      "cp_l20": 694,
+      "cp_l25_boosted": 868
     }
   ],
-  "summary": "Ho-Oh: 2207 / 2759",
-  "generated_utc": "2026-12-16 21:23 UTC"
+  "summary": "Bergmite: 694 / 868",
+  "generated_utc": "2026-12-17 10:23 UTC"
 }
