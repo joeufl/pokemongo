@@ -1,18 +1,24 @@
 {
-  "date": "2026-12-17",
-  "event": "Bergmite Spotlight Hour",
-  "eventType": "pokemon-spotlight-hour",
-  "pokemon": "Bergmite",
-  "cp_l20": 694,
-  "cp_l25_boosted": 868,
+  "date": "2026-12-18",
+  "event": "Current 5-star raid bosses",
+  "eventType": "raid-battles",
+  "pokemon": "Ho-Oh",
+  "cp_l20": 2207,
+  "cp_l25_boosted": 2759,
   "all": [
     {
-      "name": "Bergmite",
-      "speciesId": "bergmite",
-      "cp_l20": 694,
-      "cp_l25_boosted": 868
+      "name": "Ho-Oh",
+      "speciesId": "ho_oh",
+      "cp_l20": 2207,
+      "cp_l25_boosted": 2759
+    },
+    {
+      "name": "Shadow Dialga",
+      "speciesId": "dialga",
+      "cp_l20": 2307,
+      "cp_l25_boosted": 2884
     }
   ],
-  "summary": "Bergmite: 694 / 868",
-  "generated_utc": "2026-12-17 18:03 UTC"
+  "summary": "Ho-Oh: 2207 / 2759\nShadow Dialga: 2307 / 2884",
+  "generated_utc": "2026-12-18 10:24 UTC"
 }
