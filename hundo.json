@@ -1,24 +1,18 @@
 {
-  "date": "2026-12-22",
-  "event": "Current 5-star raid bosses",
-  "eventType": "raid-battles",
-  "pokemon": "Ho-Oh",
-  "cp_l20": 2207,
-  "cp_l25_boosted": 2759,
+  "date": "2026-12-23",
+  "event": "Lugia Raid Hour",
+  "eventType": "raid-hour",
+  "pokemon": "Lugia",
+  "cp_l20": 2115,
+  "cp_l25_boosted": 2645,
   "all": [
     {
-      "name": "Ho-Oh",
-      "speciesId": "ho_oh",
-      "cp_l20": 2207,
-      "cp_l25_boosted": 2759
-    },
-    {
-      "name": "Shadow Dialga",
-      "speciesId": "dialga",
-      "cp_l20": 2307,
-      "cp_l25_boosted": 2884
+      "name": "Lugia",
+      "speciesId": "lugia",
+      "cp_l20": 2115,
+      "cp_l25_boosted": 2645
     }
   ],
-  "summary": "Ho-Oh: 2207 / 2759\nShadow Dialga: 2307 / 2884",
-  "generated_utc": "2026-12-22 19:38 UTC"
+  "summary": "Lugia: 2115 / 2645",
+  "generated_utc": "2026-12-23 10:24 UTC"
 }
