@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-23",
-  "event": "Lugia Raid Hour",
-  "eventType": "raid-hour",
-  "pokemon": "Lugia",
-  "cp_l20": 2115,
-  "cp_l25_boosted": 2645,
+  "date": "2026-12-24",
+  "event": "Delibird Spotlight Hour",
+  "eventType": "pokemon-spotlight-hour",
+  "pokemon": "Delibird",
+  "cp_l20": 625,
+  "cp_l25_boosted": 781,
   "all": [
     {
-      "name": "Lugia",
-      "speciesId": "lugia",
-      "cp_l20": 2115,
-      "cp_l25_boosted": 2645
+      "name": "Delibird",
+      "speciesId": "delibird",
+      "cp_l20": 625,
+      "cp_l25_boosted": 781
     }
   ],
-  "summary": "Lugia: 2115 / 2645",
-  "generated_utc": "2026-12-23 19:18 UTC"
+  "summary": "Delibird: 625 / 781",
+  "generated_utc": "2026-12-24 10:24 UTC"
 }
