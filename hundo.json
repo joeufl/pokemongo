@@ -1,18 +1,24 @@
 {
-  "date": "2026-12-24",
-  "event": "Delibird Spotlight Hour",
-  "eventType": "pokemon-spotlight-hour",
-  "pokemon": "Delibird",
-  "cp_l20": 625,
-  "cp_l25_boosted": 781,
+  "date": "2026-12-25",
+  "event": "Current 5-star raid bosses",
+  "eventType": "raid-battles",
+  "pokemon": "Lugia",
+  "cp_l20": 2115,
+  "cp_l25_boosted": 2645,
   "all": [
     {
-      "name": "Delibird",
-      "speciesId": "delibird",
-      "cp_l20": 625,
-      "cp_l25_boosted": 781
+      "name": "Lugia",
+      "speciesId": "lugia",
+      "cp_l20": 2115,
+      "cp_l25_boosted": 2645
+    },
+    {
+      "name": "Shadow Dialga",
+      "speciesId": "dialga",
+      "cp_l20": 2307,
+      "cp_l25_boosted": 2884
     }
   ],
-  "summary": "Delibird: 625 / 781",
-  "generated_utc": "2026-12-24 19:14 UTC"
+  "summary": "Lugia: 2115 / 2645\nShadow Dialga: 2307 / 2884",
+  "generated_utc": "2026-12-25 16:39 UTC"
 }
