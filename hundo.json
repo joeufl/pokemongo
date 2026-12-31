@@ -1,30 +1,24 @@
 {
-  "date": "2026-12-30",
-  "event": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour",
-  "eventType": "raid-hour",
-  "pokemon": "Tornadus (Therian Forme)",
-  "cp_l20": 1837,
-  "cp_l25_boosted": 2296,
+  "date": "2026-12-31",
+  "event": "Plusle and Minun Spotlight Hour",
+  "eventType": "pokemon-spotlight-hour",
+  "pokemon": "Plusle",
+  "cp_l20": 1016,
+  "cp_l25_boosted": 1270,
   "all": [
     {
-      "name": "Tornadus (Therian Forme)",
-      "speciesId": "tornadus_therian",
-      "cp_l20": 1837,
-      "cp_l25_boosted": 2296
+      "name": "Plusle",
+      "speciesId": "plusle",
+      "cp_l20": 1016,
+      "cp_l25_boosted": 1270
     },
     {
-      "name": "Thundurus (Therian Forme)",
-      "speciesId": "thundurus_therian",
-      "cp_l20": 2091,
-      "cp_l25_boosted": 2614
-    },
-    {
-      "name": "Landorus (Therian Forme)",
-      "speciesId": "landorus_therian",
-      "cp_l20": 2241,
-      "cp_l25_boosted": 2801
+      "name": "Minun",
+      "speciesId": "minun",
+      "cp_l20": 968,
+      "cp_l25_boosted": 1210
     }
   ],
-  "summary": "Tornadus (Therian Forme): 1837 / 2296\nThundurus (Therian Forme): 2091 / 2614\nLandorus (Therian Forme): 2241 / 2801",
-  "generated_utc": "2026-12-30 20:44 UTC"
+  "summary": "Plusle: 1016 / 1270\nMinun: 968 / 1210",
+  "generated_utc": "2026-12-31 17:18 UTC"
 }
