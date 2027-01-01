@@ -1,24 +1,36 @@
 {
-  "date": "2026-12-31",
-  "event": "Plusle and Minun Spotlight Hour",
-  "eventType": "pokemon-spotlight-hour",
-  "pokemon": "Plusle",
-  "cp_l20": 1016,
-  "cp_l25_boosted": 1270,
+  "date": "2027-01-01",
+  "event": "Current 5-star raid bosses",
+  "eventType": "raid-battles",
+  "pokemon": "Tornadus (Therian)",
+  "cp_l20": 1837,
+  "cp_l25_boosted": 2296,
   "all": [
     {
-      "name": "Plusle",
-      "speciesId": "plusle",
-      "cp_l20": 1016,
-      "cp_l25_boosted": 1270
+      "name": "Tornadus (Therian)",
+      "speciesId": "tornadus_therian",
+      "cp_l20": 1837,
+      "cp_l25_boosted": 2296
     },
     {
-      "name": "Minun",
-      "speciesId": "minun",
-      "cp_l20": 968,
-      "cp_l25_boosted": 1210
+      "name": "Thundurus (Therian)",
+      "speciesId": "thundurus_therian",
+      "cp_l20": 2091,
+      "cp_l25_boosted": 2614
+    },
+    {
+      "name": "Landorus (Therian)",
+      "speciesId": "landorus_therian",
+      "cp_l20": 2241,
+      "cp_l25_boosted": 2801
+    },
+    {
+      "name": "Shadow Dialga",
+      "speciesId": "dialga",
+      "cp_l20": 2307,
+      "cp_l25_boosted": 2884
     }
   ],
-  "summary": "Plusle: 1016 / 1270\nMinun: 968 / 1210",
-  "generated_utc": "2026-12-31 20:13 UTC"
+  "summary": "Tornadus (Therian): 1837 / 2296\nThundurus (Therian): 2091 / 2614\nLandorus (Therian): 2241 / 2801\nShadow Dialga: 2307 / 2884",
+  "generated_utc": "2027-01-01 17:34 UTC"
 }
